@@ -10,6 +10,13 @@ Each search result has a 'Score' that determines its relevance, a 'FullGeom' tha
 
 The content of the 'DisplayTitle' and 'DisplayDescription' fields depends on the indexing configuration applied for the individual layer being indexed. 
 
+### Example request
+````javascript
+HttpGet: http://localhost:8080/openapi/search?q=Brussels&maxresults=1
+````
+
+
+### Example response
 ````json
 {
 	"data":[
