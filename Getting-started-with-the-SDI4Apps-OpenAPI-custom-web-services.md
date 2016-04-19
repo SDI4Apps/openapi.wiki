@@ -1,5 +1,5 @@
 Web Services:
-* [GitHub]
+* [[Search web service|search-web-service]]
 
 The search web service supports the following four parameters
 * q (mandatory): any textual search term, can be multi-words and can be partial with * as a wildcard character
