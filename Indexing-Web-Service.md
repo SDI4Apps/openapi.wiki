@@ -1,0 +1,1 @@
+The indexing Web Service places spatial data files in a queue that is processed by a background process every 10 minutes.
