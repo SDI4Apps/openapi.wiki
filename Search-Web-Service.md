@@ -11,10 +11,27 @@ Each search result has a 'Score' that determines its relevance, a 'FullGeom' tha
 The content of the 'DisplayTitle' and 'DisplayDescription' fields depends on the indexing configuration applied for the individual layer being indexed. 
 
 ### Example request
+The Web Service implements CORS and accepts all clients by default. It can be called from any JavaScript or HTTP client. It supports both Http GET and POST requests.
+
+Calling the service from the address line in your web browser:
 ````javascript
-HttpGet: http://localhost:8080/openapi/search?q=Brussels&maxresults=1
+http://localhost:8080/openapi/search?q=Brussels&maxresults=1
 ````
 
+Calling the service using the s4a.js client-side JavaScript library:
+````javascript
+
+var myQuery = new s4a.ir.QueryHelper();
+
+var myQueryResults = myQuery
+    .setQuery(‘Brussels’)
+    .setMaxResults(1)
+    .query() // Function returns a jQuery ‘Promise’
+
+myQueryResults.then(function(response) {
+     // Do something with the query results
+};
+````
 
 ### Example response
 ````json
