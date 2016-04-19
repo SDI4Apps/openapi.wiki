@@ -1,3 +1,6 @@
+Web Services:
+* [Search]
+
 ## Search
 
 The search web service supports the following four parameters
