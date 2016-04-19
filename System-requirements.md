@@ -1,4 +1,4 @@
-## System requirements
+## Dependencies
 * Java 1.7.0 - platform server is configured with Java(TM) SE Runtime Environment (build 1.7.0_80-b15)
 * Apache Tomcat >= 7.0
 * GDAL/OGR Java SWIG bindings >= 1.11.0
